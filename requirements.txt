@@ -4,3 +4,4 @@ mcp==1.7.1
 prompt-toolkit==3.0.52
 mcp[cli]==1.7.1
 uv==0.9.8
+rpds-py==0.28.0

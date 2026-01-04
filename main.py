@@ -53,8 +53,9 @@ async def main():
             clients=clients,
             chatgpt_service=chatgpt_service,
         )
-
+        print("Initialized chat client.")
         cli = CliApp(chat)
+        print("Initialized CLI app.")
         await cli.initialize()
         await cli.run()
 
